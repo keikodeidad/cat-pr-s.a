@@ -12,8 +12,8 @@ return [
     |
     */
 
-    'email' => env('ADMIN_EMAIL', 'admin@iestp.edu.pe'),
+    'email' => env('ADMIN_EMAIL', 'main@iestp.edu.pe'),
 
-    'password' => env('ADMIN_PASSWORD', 'Admin12345!'),
+    'password' => env('ADMIN_PASSWORD', 'main12345!'),
 
 ];

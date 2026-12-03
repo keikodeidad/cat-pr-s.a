@@ -45,7 +45,7 @@ class AuthController extends Controller
 
         if (! Auth::attempt($credentials, $request->boolean('remember'))) {
             throw ValidationException::withMessages([
-                'email' => 'Las credenciales proporcionadas no son válidas.',
+               'email' => 'Las credenciales proporcionadas no son válidas.',
             ]);
         }
 
